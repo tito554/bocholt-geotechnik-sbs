@@ -1,0 +1,47 @@
+# Bocholt
+
+> Geotechnical engineering company in Germany, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Aushub Untertagebau](https://bocholt.geotechnik.sbs/aushub-untertagebau/)
+- [Bemessung Rammpfahlen](https://bocholt.geotechnik.sbs/bemessung-rammpfahlen/)
+- [Bodenmechanische Untersuchung](https://bocholt.geotechnik.sbs/bodenmechanische-untersuchung/)
+- [Bodenverbesserung](https://bocholt.geotechnik.sbs/bodenverbesserung/)
+- [Boschungsstabilitatsanalyse](https://bocholt.geotechnik.sbs/boschungsstabilitatsanalyse/)
+- [Direkter Scherversuch](https://bocholt.geotechnik.sbs/direkter-scherversuch/)
+- [Einaxialer Druckversuch](https://bocholt.geotechnik.sbs/einaxialer-druckversuch/)
+- [Erkundung](https://bocholt.geotechnik.sbs/erkundung/)
+- [Felddichtebestimmung](https://bocholt.geotechnik.sbs/felddichtebestimmung/)
+- [Flachdilatometer Versuch](https://bocholt.geotechnik.sbs/flachdilatometer-versuch/)
+- [Fundamente](https://bocholt.geotechnik.sbs/fundamente/)
+- [Geophysik](https://bocholt.geotechnik.sbs/geophysik/)
+- [Geotechnische Baugrubenuberwachung](https://bocholt.geotechnik.sbs/geotechnische-baugrubenuberwachung/)
+- [Ground Penetrating Radar](https://bocholt.geotechnik.sbs/ground-penetrating-radar/)
+- [Grundungen](https://bocholt.geotechnik.sbs/grundungen/)
+- [Grundungen Schuttungen](https://bocholt.geotechnik.sbs/grundungen-schuttungen/)
+- [Hange Boschungen](https://bocholt.geotechnik.sbs/hange-boschungen/)
+- [Hange Wande](https://bocholt.geotechnik.sbs/hange-wande/)
+- [In Situ Prufungen](https://bocholt.geotechnik.sbs/in-situ-prufungen/)
+- [Labor](https://bocholt.geotechnik.sbs/labor/)
+- [Labor In Situ](https://bocholt.geotechnik.sbs/labor-in-situ/)
+- [Mechanisch Stabilisierter Erdkorper](https://bocholt.geotechnik.sbs/mechanisch-stabilisierter-erdkorper/)
+- [Pfahlanalyse Mantelreibung Vs Spitzendruck](https://bocholt.geotechnik.sbs/pfahlanalyse-mantelreibung-vs-spitzendruck/)
+- [Sanierung Kontaminierter Boden](https://bocholt.geotechnik.sbs/sanierung-kontaminierter-boden/)
+- [Schuttstromanalyse](https://bocholt.geotechnik.sbs/schuttstromanalyse/)
+- [Seismik](https://bocholt.geotechnik.sbs/seismik/)
+- [Spundwandbemessung](https://bocholt.geotechnik.sbs/spundwandbemessung/)
+- [Standard Penetration Test](https://bocholt.geotechnik.sbs/standard-penetration-test/)
+- [Standortantwortanalyse](https://bocholt.geotechnik.sbs/standortantwortanalyse/)
+- [Straengeotechnik](https://bocholt.geotechnik.sbs/straengeotechnik/)
+- [Stutzwandbemessung](https://bocholt.geotechnik.sbs/stutzwandbemessung/)
+- [Umgang Organischen Boden](https://bocholt.geotechnik.sbs/umgang-organischen-boden/)
+- [Ungestorte Probenahme](https://bocholt.geotechnik.sbs/ungestorte-probenahme/)
+- [Untersuchung](https://bocholt.geotechnik.sbs/untersuchung/)
+- [Untertagebau](https://bocholt.geotechnik.sbs/untertagebau/)
+
+## Contact
+- Website: https://bocholt.geotechnik.sbs/
+
+## About
+This page provides information about geotechnical engineering services available in Germany.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.
