@@ -1,248 +1,275 @@
-<!DOCTYPE html>
-<html lang="de">
-<head><link rel="icon" type="image/svg+xml" href="/img/favicon.svg"><link rel="apple-touch-icon" href="/img/favicon.svg">
-<meta charset="UTF-8"><meta name="theme-color" content="#0A2540">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SPT (Standard Penetration Test) in Bocholt – präzise Baugrunde…</title>
-<meta name="description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des Bodens ermitteln – für sichere Gründungen.">
-<link rel="canonical" href="https://bocholt.geotechnik.sbs/standard-penetration-test/">
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung">
-<meta property="og:description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des Bodens ermitteln – für sichere Gründungen.">
-<meta property="og:url" content="https://bocholt.geotechnik.sbs/standard-penetration-test/">
-<meta property="og:site_name" content="Bocholt De">
-<meta property="og:image" content="https://bocholt-de.geotechnik.sbs/img/ensayo-spt-5.webp">
-<meta property="og:locale" content="de_DE">
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung">
-<meta name="twitter:description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des Bodens ermitteln – für sichere Gründungen.">
-
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung", "description": "Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des Bodens ermitteln – für sichere Gründungen.", "areaServed": {"@type": "City", "name": "Bocholt"}, "provider": {"@type": "LocalBusiness", "name": "Bocholt De", "email": "kontakt@geotechnik.sbs", "telephone": "", "address": {"@type": "PostalAddress", "addressLocality": "Bocholt", "addressCountry": "DE"}}, "url": "https://bocholt-de.geotechnik.sbs/ensayo-spt"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was kostet ein SPT in Bocholt?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kosten für einen Standard-Penetration-Test liegen in Bocholt zwischen 480 und 610 Euro pro Bohrpunkt, inklusive Bohransatz, Hammerarbeit und Protokollierung. Der Preis variiert mit der Tiefe und der Anzahl der Messintervalle. Bei mehr als fünf Bohrpunkten gewähren wir einen Rabatt von 10 Prozent."}}, {"@type": "Question", "name": "Wie tief kann der SPT in Bocholt durchgeführt werden?", "acceptedAnswer": {"@type": "Answer", "text": "Mit dem automatischen Hammer erreichen wir in den quartären Kiesen und Sanden typischerweise Tiefen von 15 bis 25 Metern. Unterhalb des Grundwasserspiegels setzen wir eine Spülhilfe ein, um den Bohrfortschritt zu gewährleisten. In tertiären Tonen stoppt der Versuch oft bei 10 Metern, da die Eindringwiderstände über 60 Schläge steigen."}}, {"@type": "Question", "name": "Unterscheidet sich der N-Wert in Bocholt von anderen Regionen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, deutlich. In den Niederterrassen der Issel liegen die N-Werte zwischen 20 und 40, während sie in den Auenlehmen der Aa oft unter 15 fallen. Im Stadtteil Barlo, wo Kiese dominieren, sind Werte über 45 keine Seltenheit. Die regionale Geologie macht eine lokale Kalibrierung der Korrelationen erforderlich."}}, {"@type": "Question", "name": "Welche Norm gilt für den SPT in Deutschland?", "acceptedAnswer": {"@type": "Answer", "text": "Der SPT wird in Deutschland nach DIN EN ISO 22476-3 durchgeführt. Die Norm schreibt den automatischen Hammer, eine Fallhöhe von 76 cm und die Aufzeichnung der Schlagzahlen für jede 15-cm-Stufe vor. Zusätzlich gilt DIN 4020 für die Planung der Untersuchungen und die Probengewinnung."}}, {"@type": "Question", "name": "Kann der SPT in Bocholt bei hohem Grundwasserstand durchgeführt werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, der SPT funktioniert direkt im Grundwasser. Der Bohrer wird verrohrt, und der Hammer schlägt unter Wasser. Der N-Wert wird dann als N_60 oder N_70 korrigiert, um den Einfluss des Auftriebs auf die Fallenergie zu kompensieren. In Bocholt mit seinem hohen Grundwasserspiegel ist das die Standardpraxis."}}]}</script>
-<style>
-:root {
-    --primary: #E11D48;
-    --accent: #F43F5E;
-    --dark: #18181B;
-    --bg: #FAFAF9;
-    --text: #18181B;
-    --font-h: 'Inter', 'Segoe UI', sans-serif;
-    --font-b: 'Inter', 'Segoe UI', sans-serif;
+<!DOCTYPE html><html lang="de"><head><link rel="icon" type="image/svg+xml" href="/img/favicon.svg"><link rel="apple-touch-icon" href="/img/favicon.svg"><meta charset="UTF-8"><meta name="theme-color" content="#0A2540"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>SPT (Standard Penetration Test) in Bocholt – präzise Baugrunde…</title><meta name="description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie,"><link rel="canonical" href="https://bocholt.geotechnik.sbs/standard-penetration-test/"><meta property="og:type" content="website"><meta property="og:title" content="SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung"><meta property="og:description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren"><meta property="og:url" content="https://bocholt.geotechnik.sbs/standard-penetration-test/"><meta property="og:site_name" content="Bocholt De"><meta property="og:image" content="https://bocholt-de.geotechnik.sbs/img/sondaje-spt-5.webp"><meta property="og:locale" content="de_DE"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung"><meta name="twitter:description" content="Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des..."> <script type="application/ld+json">{"@context":"https://schema.org","itemListElement":[{"item":"/","@type":"ListItem","name":"Start","position":1},{"@type":"ListItem","name":"SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung","position":2}],"@type":"BreadcrumbList"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","provider":{"telephone":"","@type":"LocalBusiness","name":"Bocholt De","email":"kontakt@geotechnik.sbs","address":{"addressCountry":"DE","@type":"PostalAddress","addressLocality":"Bocholt"}},"description":"Standard Penetration Test (SPT) in Bocholt nach DIN EN ISO 22476-3. Erfahren Sie, wie wir mit diesem Verfahren die Tragfähigkeit und Lagerungsdichte des Bodens ermitteln – für sichere Gründungen.","areaServed":{"@type":"City","name":"Bocholt"},"@type":"Service","name":"SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung","url":"https://bocholt-de.geotechnik.sbs/sondaje-spt"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","mainEntity":[{"@type":"Question","name":"Was kostet ein SPT in Bocholt?","acceptedAnswer":{"@type":"Answer","text":"Die Kosten für einen Standard-Penetration-Test liegen in Bocholt zwischen 480 und 610 Euro pro Bohrpunkt, inklusive Bohransatz, Hammerarbeit und Protokollierung. Der Preis variiert mit der Tiefe und der Anzahl der Messintervalle. Bei mehr als fünf Bohrpunkten gewähren wir einen Rabatt von 10 Prozent."}},{"@type":"Question","name":"Wie tief kann der SPT in Bocholt durchgeführt werden?","acceptedAnswer":{"@type":"Answer","text":"Mit dem automatischen Hammer erreichen wir in den quartären Kiesen und Sanden typischerweise Tiefen von 15 bis 25 Metern. Unterhalb des Grundwasserspiegels setzen wir eine Spülhilfe ein, um den Bohrfortschritt zu gewährleisten. In tertiären Tonen stoppt der Versuch oft bei 10 Metern, da die Eindringwiderstände über 60 Schläge steigen."}},{"@type":"Question","name":"Unterscheidet sich der N-Wert in Bocholt von anderen Regionen?","acceptedAnswer":{"@type":"Answer","text":"Ja, deutlich. In den Niederterrassen der Issel liegen die N-Werte zwischen 20 und 40, während sie in den Auenlehmen der Aa oft unter 15 fallen. Im Stadtteil Barlo, wo Kiese dominieren, sind Werte über 45 keine Seltenheit. Die regionale Geologie macht eine lokale Kalibrierung der Korrelationen erforderlich."}},{"@type":"Question","name":"Welche Norm gilt für den SPT in Deutschland?","acceptedAnswer":{"@type":"Answer","text":"Der SPT wird in Deutschland nach DIN EN ISO 22476-3 durchgeführt. Die Norm schreibt den automatischen Hammer, eine Fallhöhe von 76 cm und die Aufzeichnung der Schlagzahlen für jede 15-cm-Stufe vor. Zusätzlich gilt DIN 4020 für die Planung der Untersuchungen und die Probengewinnung."}},{"@type":"Question","name":"Kann der SPT in Bocholt bei hohem Grundwasserstand durchgeführt werden?","acceptedAnswer":{"@type":"Answer","text":"Ja, der SPT funktioniert direkt im Grundwasser. Der Bohrer wird verrohrt, und der Hammer schlägt unter Wasser. Der N-Wert wird dann als N_60 oder N_70 korrigiert, um den Einfluss des Auftriebs auf die Fallenergie zu kompensieren. In Bocholt mit seinem hohen Grundwasserspiegel ist das die Standardpraxis."}}],"@type":"FAQPage"}</script>
+<style>/*afx*/@media (max-width: 900px) {
+.sidebar { display: none; }
+.content-area { flex-direction: column; }
+.container { padding: 1rem; }
+.header-top { flex-direction: column; text-align: center; }
+main { padding: 1.5rem; }
 }
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: var(--font-b); color: var(--text); background: var(--bg); line-height: 1.75; font-size: 15px; }
-a { color: var(--primary); text-decoration: none; }
-h1, h2, h3, h4 { font-family: var(--font-h); }
-
+footer { text-align: center; padding: 2rem; font-size: .8rem; color: #94a3b8; background: var(--dark); color: rgba(255,255,255,0.7); }
+.sidebar .cat {
+cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+padding: .65rem 1rem; color: rgba(255,255,255,0.85); font-size: .85rem; font-weight: 500;
+transition: background .15s;
+border-top: 1px solid rgba(255,255,255,0.04);
+}
+.cta .contacto-line { font-size: 1rem; margin: .5rem 0; }
+.sidebar nav .home:hover { background: rgba(255,255,255,0.08); }
+.sidebar .sub a:hover { color: #c9a961; background: rgba(201,169,97,0.06); border-left-color: #c9a961; }
+main section { margin-bottom: 1.5rem; }
+.sidebar .sub { display: none; background: rgba(0,0,0,0.15); flex-direction: column; }
+.normas { background: rgba(0,0,0,0.03); padding: 1rem 1.5rem; border-radius: 8px; border-left: 4px solid var(--primary); margin: 1.5rem 0; font-size: .9rem; }
+header h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.3; color: white; font-weight: 700; }
+.cat-name:hover{text-decoration:underline;text-underline-offset:3px}
+.sidebar .home {
+display: block; padding: .65rem 1rem; color: rgba(255,255,255,0.9);
+font-size: .85rem; font-weight: 600;
+border-bottom: 1px solid rgba(255,255,255,0.1);
+text-decoration: none;
+}
+.servicio:hover { border-color: var(--primary); }
+.header-contact a:hover { color: white; }
+.sidebar .cat.open + .sub { display: flex; }
+#mapa-ciudad { height: 240px; max-width: 630px; margin: 1.5rem auto; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.servicio p { margin: 0; font-size: .9rem; color: #475569; }
+.cat-sub-wrap{padding:.4rem 0 .8rem;background:rgba(0,0,0,.15)}
+.cat-row:hover{background:rgba(255,255,255,.05)}
+.cat-arrow{display:inline-block;transition:transform .2s ease;font-size:.85rem}
+summary { padding: 1rem 1.25rem; cursor: pointer; font-weight: 500; color: var(--dark); background: #f8fafc; list-style: none; }
 .content-area { display: flex; gap: 1.5rem; align-items: flex-start; }
-.sidebar {
-    width: 240px; background: var(--dark); color: white; flex-shrink: 0;
-    border-radius: 10px; position: sticky; top: 1rem; overflow: hidden;
-    max-height: calc(100vh - 2rem); overflow-y: auto;
+h1, h2, h3, h4 { font-family: var(--font-h); }
+main p { margin-bottom: 1rem; color: #334155; }
+.cat-sub-wrap a:hover{opacity:1;background:rgba(255,255,255,.05)}
+body { font-family: var(--font-b); color: var(--text); background: var(--bg); line-height: 1.75; font-size: 15px; }
+.cta { background: var(--dark); color: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; text-align: center; }
+.sidebar .sub a {
+display: block; padding: .4rem 1rem .4rem 1.75rem; color: rgba(255,255,255,0.7);
+font-size: .78rem; transition: all .15s; text-decoration: none;
+border-left: 2px solid transparent;
 }
+.container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+.servicios-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+main h2 { color: var(--dark); font-size: 1.35rem; margin: 2rem 0 1rem; padding-bottom: .5rem; border-bottom: 2px solid #e2e8f0; font-weight: 600; }
+details[open] summary::before { content: '− '; }
+.sidebar .cat.open .arrow { transform: rotate(90deg); }
+.cta .contacto-line a { color: white; text-decoration: underline; }
+.cat-toggle:hover{background:rgba(255,255,255,.1)}
+a { color: var(--primary); text-decoration: none; }
+footer a { color: rgba(255,255,255,0.85); }
+summary::before { content: '+ '; color: var(--primary); font-weight: 700; }
+:root {
+--primary: #E11D48;
+--accent: #F43F5E;
+--dark: #18181B;
+--bg: #FAFAF9;
+--text: #18181B;
+--font-h: 'Inter', 'Segoe UI', sans-serif;
+--font-b: 'Inter', 'Segoe UI', sans-serif;
+}
+.sidebar {
+width: 240px; background: var(--dark); color: white; flex-shrink: 0;
+border-radius: 10px; position: sticky; top: 1rem; overflow: hidden;
+max-height: calc(100vh - 2rem); overflow-y: auto;
+}
+.cat-row{display:flex;align-items:stretch;justify-content:space-between;background:transparent;transition:background .15s;border-bottom:1px solid rgba(255,255,255,.05)}
+.header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; gap: 1rem; flex-wrap: wrap; }
 /* FIX 2026-04-18: selectores sin 'nav' para coincidir con el HTML real generado */
 .sidebar { padding: .5rem 0; }
-.sidebar .cat {
-    cursor: pointer; display: flex; justify-content: space-between; align-items: center;
-    padding: .65rem 1rem; color: rgba(255,255,255,0.85); font-size: .85rem; font-weight: 500;
-    transition: background .15s;
-    border-top: 1px solid rgba(255,255,255,0.04);
-}
-.sidebar .cat:hover { background: rgba(255,255,255,0.08); }
-.sidebar .cat .arrow { font-size: .65rem; transition: transform .2s; }
-.sidebar .cat.open .arrow { transform: rotate(90deg); }
-.sidebar .sub { display: none; background: rgba(0,0,0,0.15); flex-direction: column; }
-.sidebar .cat.open + .sub { display: flex; }
-.sidebar .sub a {
-    display: block; padding: .4rem 1rem .4rem 1.75rem; color: rgba(255,255,255,0.7);
-    font-size: .78rem; transition: all .15s; text-decoration: none;
-    border-left: 2px solid transparent;
-}
-.sidebar .sub a:hover { color: #c9a961; background: rgba(201,169,97,0.06); border-left-color: #c9a961; }
-.sidebar .home {
-    display: block; padding: .65rem 1rem; color: rgba(255,255,255,0.9);
-    font-size: .85rem; font-weight: 600;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-    text-decoration: none;
-}
-.sidebar nav .home:hover { background: rgba(255,255,255,0.08); }
-
-header { background: var(--dark); color: white; padding: 1.5rem 0 2rem; }
-.header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; gap: 1rem; flex-wrap: wrap; }
-.header-contact a { color: rgba(255,255,255,0.85); font-size: .9rem; }
-.header-contact a:hover { color: white; }
-header h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.3; color: white; font-weight: 700; }
-.container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
-main { background: white; border-radius: 12px; padding: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); margin-bottom: 2rem; flex: 1; min-width: 0; }
-main section { margin-bottom: 1.5rem; }
-main h2 { color: var(--dark); font-size: 1.35rem; margin: 2rem 0 1rem; padding-bottom: .5rem; border-bottom: 2px solid #e2e8f0; font-weight: 600; }
-main h3 { color: var(--dark); font-size: 1.05rem; margin: 1.5rem 0 .5rem; font-weight: 600; }
-main p { margin-bottom: 1rem; color: #334155; }
-
-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: .9rem; }
-th, td { padding: .85rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
-th { background: var(--dark); color: white; font-weight: 600; font-family: var(--font-h); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; }
-tr:nth-child(even) { background: #f8fafc; }
-
-.normas { background: rgba(0,0,0,0.03); padding: 1rem 1.5rem; border-radius: 8px; border-left: 4px solid var(--primary); margin: 1.5rem 0; font-size: .9rem; }
-.servicios-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
-.servicio { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; transition: border-color .2s; }
-.servicio:hover { border-color: var(--primary); }
-.servicio h3 { margin: 0 0 .5rem; color: var(--dark); font-size: .95rem; }
-.servicio p { margin: 0; font-size: .9rem; color: #475569; }
-
-details { margin-bottom: .75rem; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; }
-summary { padding: 1rem 1.25rem; cursor: pointer; font-weight: 500; color: var(--dark); background: #f8fafc; list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::before { content: '+ '; color: var(--primary); font-weight: 700; }
-details[open] summary::before { content: '− '; }
-summary:hover { background: rgba(0,0,0,0.02); }
-details p { padding: .75rem 1.25rem; font-size: .9rem; color: #475569; margin: 0; }
-
-.cta { background: var(--dark); color: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; text-align: center; }
-
-.cta .whatsapp-btn {
-    display: inline-block; background: #25D366; color: white;
-    padding: .75rem 1.75rem; border-radius: 8px; font-weight: 600;
-    margin-bottom: 1.25rem; font-size: 1rem;
-}
-.cta .whatsapp-btn:hover { background: #1eb853; }
-.cta .whatsapp-sub { font-size: .85rem; opacity: .85; margin-bottom: 1rem; }
-.cta .contacto-line { font-size: 1rem; margin: .5rem 0; }
-.cta .contacto-line a { color: white; text-decoration: underline; }
-
-footer { text-align: center; padding: 2rem; font-size: .8rem; color: #94a3b8; background: var(--dark); color: rgba(255,255,255,0.7); }
-footer a { color: rgba(255,255,255,0.85); }
-
-#mapa-ciudad { height: 240px; max-width: 630px; margin: 1.5rem auto; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
-
-@media (max-width: 900px) {
-    .sidebar { display: none; }
-    .content-area { flex-direction: column; }
-    .header-top { flex-direction: column; text-align: center; }
-    main { padding: 1.5rem; }
-    .container { padding: 1rem; }
-}
-
-.cat-row{display:flex;align-items:stretch;justify-content:space-between;background:transparent;transition:background .15s;border-bottom:1px solid rgba(255,255,255,.05)}
-.cat-row:hover{background:rgba(255,255,255,.05)}
-.cat-name{flex:1;padding:.85rem 1.1rem;color:inherit;text-decoration:none;font-weight:600;line-height:1.3;display:block}
-.cat-name:hover{text-decoration:underline;text-underline-offset:3px}
-.cat-toggle{width:48px;background:transparent;border:none;border-left:1px solid rgba(255,255,255,.08);color:inherit;cursor:pointer;font-size:1.05rem;padding:0;display:flex;align-items:center;justify-content:center;transition:background .15s}
-.cat-toggle:hover{background:rgba(255,255,255,.1)}
-.cat-toggle[aria-expanded="true"] .cat-arrow{transform:rotate(180deg)}
-.cat-arrow{display:inline-block;transition:transform .2s ease;font-size:.85rem}
-.cat-sub-wrap{padding:.4rem 0 .8rem;background:rgba(0,0,0,.15)}
 .cat-sub-wrap a{display:block;padding:.5rem 1.1rem .5rem 1.8rem;color:inherit;text-decoration:none;font-size:.92rem;opacity:.85;transition:opacity .15s,background .15s}
-.cat-sub-wrap a:hover{opacity:1;background:rgba(255,255,255,.05)}
-</style>
-<style id="layout-override">
-@media(min-width:901px){
-  .content-area{display:flex!important;gap:1.5rem!important;align-items:flex-start!important}
-  .sidebar{width:240px!important;flex-shrink:0!important;background:#0A0A0A!important;color:#FFF!important;border-radius:10px!important;position:sticky!important;top:1rem!important;max-height:calc(100vh - 2rem)!important;overflow-y:auto!important}
-  .sidebar nav,.sidebar .nav{display:block!important}
-  .layout{display:grid!important;grid-template-columns:240px 1fr!important;gap:0!important;max-width:1200px!important;margin:0 auto!important;padding:2rem!important}
-  aside{align-self:start!important}
-  .navbar{display:flex!important;align-items:center!important;justify-content:space-between!important}
-  .navbar .nav{display:flex!important;flex-wrap:nowrap!important;gap:1.2rem!important;align-items:center!important;overflow:visible!important;justify-content:space-between!important}
-  main{flex:1!important;min-width:0!important}
-  body{background:#FAFAFA!important;color:#18181B!important}
+main h3 { color: var(--dark); font-size: 1.05rem; margin: 1.5rem 0 .5rem; font-weight: 600; }
+.header-contact a { color: rgba(255,255,255,0.85); font-size: .9rem; }
+summary::-webkit-details-marker { display: none; }
+main { background: white; border-radius: 12px; padding: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); margin-bottom: 2rem; flex: 1; min-width: 0; }
+.cat-toggle[aria-expanded="true"] .cat-arrow{transform:rotate(180deg)}
+summary:hover { background: rgba(0,0,0,0.02); }
+tr:nth-child(even) { background: #f8fafc; }
+details { margin-bottom: .75rem; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; }
+.cta .whatsapp-sub { font-size: .85rem; opacity: .85; margin-bottom: 1rem; }
+th, td { padding: .85rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+.sidebar .cat:hover { background: rgba(255,255,255,0.08); }
+.cat-name{flex:1;padding:.85rem 1.1rem;color:inherit;text-decoration:none;font-weight:600;line-height:1.3;display:block}
+.servicio { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; transition: border-color .2s; }
+th { background: var(--dark); color: white; font-weight: 600; font-family: var(--font-h); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; }
+header { background: var(--dark); color: white; padding: 1.5rem 0 2rem; }
+details p { padding: .75rem 1.25rem; font-size: .9rem; color: #475569; margin: 0; }
+.cat-toggle{width:48px;background:transparent;border:none;border-left:1px solid rgba(255,255,255,.08);color:inherit;cursor:pointer;font-size:1.05rem;padding:0;display:flex;align-items:center;justify-content:center;transition:background .15s}
+* { margin:0; padding:0; box-sizing:border-box; }
+.cta .whatsapp-btn:hover { background: #1eb853; }
+.servicio h3 { margin: 0 0 .5rem; color: var(--dark); font-size: .95rem; }
+.sidebar .cat .arrow { font-size: .65rem; transition: transform .2s; }
+.cta .whatsapp-btn {
+display: inline-block; background: #25D366; color: white;
+padding: .75rem 1.75rem; border-radius: 8px; font-weight: 600;
+margin-bottom: 1.25rem; font-size: 1rem;
 }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: .9rem; }</style><style>/*afx*/
+@media(min-width:901px){
+.content-area{display:flex!important;gap:1.5rem!important;align-items:flex-start!important}
+.sidebar{width:240px!important;flex-shrink:0!important;background:#0A0A0A!important;color:#FFF!important;border-radius:10px!important;position:sticky!important;top:1rem!important;max-height:calc(100vh - 2rem)!important;overflow-y:auto!important}
+.navbar{display:flex!important;align-items:center!important;justify-content:space-between!important}
+.navbar .nav{display:flex!important;flex-wrap:nowrap!important;gap:1.2rem!important;align-items:center!important;overflow:visible!important;justify-content:space-between!important}
+aside{align-self:start!important}
 img{max-width:100%!important;height:auto!important}
-</style></head>
-<body>
+.layout{display:grid!important;grid-template-columns:240px 1fr!important;gap:0!important;max-width:1200px!important;margin:0 auto!important;padding:2rem!important}
+body{background:#FAFAFA!important;color:#18181B!important}
+main{flex:1!important;min-width:0!important}
+.sidebar nav,.sidebar .nav{display:block!important}
+}
+</style><style>/*afx*/header.hero, .hero { position: relative !important; }
+/* Leaflet contained */
+.leaflet-pane { z-index: 400 !important; }
+.leaflet-container { z-index: 1 !important; }
+/* Sticky para navbar específicos (NO header.hero) */
+.topbar, .navbar, .header-top, .main-header {
+position: sticky !important;
+top: 0 !important;
+z-index: 1010 !important;
+}
+.leaflet-control { z-index: 800 !important; }
+/* Dropdowns por encima del hero */
+.dd, .has-dd .dd, .nav-item .dd {
+z-index: 1100 !important;
+}</style><style>/*afx*/p a[href^="/"]:not(.cta-btn):not(.hero-cta):hover{text-decoration-color:currentColor;opacity:.85}
+p a[href^="/"]:not(.cta-btn):not(.hero-cta){color:var(--accent,#0A2540) !important;text-decoration:underline !important;text-decoration-color:rgba(29,78,216,.45);text-underline-offset:2px;font-weight:600}</style><style>/*afx*/@media (max-width:1100px){
+.nav-item{font-size:.7rem !important}
+.navbar .nav{gap:.4rem !important}
+.cta-btn{padding:.4rem .65rem !important;font-size:.68rem !important}
+}
+.logo-text .main{font-size:.95rem !important}
+/* Para layouts aberdeen/classic con clase distinta */
+header nav a,.menu a{font-size:.78rem !important}
+.cta-btn{padding:.45rem .8rem !important;font-size:.72rem !important;letter-spacing:.03em !important}
+.nav-item.has-dd .nav-arrow{font-size:.7rem !important;margin-left:.15rem !important}
+.logo-box,.brand-name,.brand{font-size:.82rem !important}
+.navbar .nav{gap:.55rem !important}
+.nav-item{font-size:.74rem !important;letter-spacing:.01em !important}
+.logo-text .sub{font-size:.72rem !important}
+/* Compactar navbar para que el menú entre completo */
+.navbar{padding:.65rem 1rem !important}
+.nav-item.has-dd .nav-cat-link{padding:.4rem .25rem !important}</style><style>/*afx*/@media (min-width:901px){
+aside{position:relative}
+aside+main,aside~main,aside~div>main{margin-left:0}
+.content-area{display:flex;gap:1rem}
+}
+@media (max-width:900px){
+aside{width:100% !important;position:static !important;height:auto !important}
+.navbar{flex-wrap:wrap}
+}
+body{overflow-x:clip;max-width:100vw}
+body>*{max-width:100vw}</style><style>/*afx*/@media (max-width:900px){body{padding-top:90px}}
+nav.navbar,.header-top,.main-header{position:fixed !important;top:0 !important;left:0 !important;right:0 !important;z-index:1010 !important}
+.hero,.hero-inner,header.hero{padding-top:1rem !important}
+body{padding-top:60px}</style><style>/*afx*/aside .cat-name,aside .sb-home,aside nav a{color:inherit}
+aside .cat-sub-wrap a:hover{background:rgba(127,127,127,.08) !important}
+/* Bg sutil que funciona en cualquier fondo */
+aside .cat-name:hover,aside .sb-home:hover{background:rgba(127,127,127,.12) !important}
+/* Adaptativo: hover preserva color heredado (white en dark sidebar, dark en light) */
+aside .cat-name:hover,aside .sb-home:hover,aside .cat-sub-wrap a:hover,
+aside nav a:hover{color:inherit !important;text-decoration:underline !important;text-underline-offset:3px}</style><style>/*afx*/.cat-toggle:hover{background:rgba(127,127,127,.12) !important}
+.cat-arrow{display:inline-block}
+.cat-toggle{width:auto !important;min-width:32px;border:none !important;border-left:none !important;background:transparent !important;box-shadow:none !important;padding:.3rem .5rem !important}</style><style>/*afx*/
+.nav-arrow,.nav-arrow:hover,.nav-arrow:focus{background:transparent !important;border:none !important;outline:none !important;padding:0 .15rem !important;color:inherit !important;cursor:pointer !important;box-shadow:none !important}
+</style><style>/*afx*/aside .cat-name:hover,aside .sb-home:hover{background:rgba(127,127,127,.12) !important}
+/* Sidebar hover adaptive */
+aside .cat-name:hover,aside .sb-home:hover,aside .cat-sub-wrap a:hover,
+aside nav a:hover{color:inherit !important;text-decoration:underline !important;text-underline-offset:3px}
+/* Layout defensive */
+body{overflow-x:clip;max-width:100vw}
+/* Inline links visibles en prosa */
+p a[href^="/"]:not(.cta-btn):not(.hero-cta):not(.nav-contact-btn){color:var(--accent,#1d4ed8) !important;text-decoration:underline !important;text-decoration-color:rgba(29,78,216,.45);text-underline-offset:2px;font-weight:600}
+.navbar .nav{gap:.55rem !important}
+aside .cat-name,aside .sb-home,aside nav a{color:inherit}
+/* Navbar compacto */
+.navbar{padding:.65rem 1rem !important}
+p a[href^="/"]:not(.cta-btn):not(.hero-cta):not(.nav-contact-btn):hover{text-decoration-color:currentColor;opacity:.85}
+body>*{max-width:100vw}
+/* Nav-arrow sin caja */
+.nav-arrow,.nav-arrow:hover,.nav-arrow:focus{background:transparent !important;border:none !important;outline:none !important;padding:0 .15rem !important;color:inherit !important;cursor:pointer !important;box-shadow:none !important}
+.logo-box,.brand-name,.brand{font-size:.82rem !important}
+.nav-item{font-size:.74rem !important;letter-spacing:.01em !important}
+.cat-toggle:hover{background:rgba(127,127,127,.12) !important}
+/* Cat-toggle sin caja */
+.cat-toggle{width:auto !important;min-width:32px;border:none !important;border-left:none !important;background:transparent !important;box-shadow:none !important;padding:.3rem .5rem !important}</style><style>/*afx*//* Sub-item links */
+.cat-sub-wrap a, .cat-sub a, .nav-cat-sub a {
+display: block !important;
+width: 100% !important;
+font-size: .82rem !important;
+line-height: 1.25 !important;
+padding: .35rem 1rem .35rem 1.8rem !important;
+white-space: normal !important;
+word-break: normal !important;
+overflow-wrap: break-word !important;
+box-sizing: border-box !important;
+}
+/* cat-row interno: SI flex para alinear name + toggle */
+.cat-row {
+display: flex !important;
+flex-wrap: nowrap !important;
+align-items: center !important;
+justify-content: space-between !important;
+width: 100% !important;
+}
+/* cat-item: BLOCK (no flex) — children flow normal y cat-sub-wrap toma full width */
+.cat-item, details {
+display: block !important;
+position: relative !important;
+}
+/* cat-sub-wrap: full width abajo */
+.cat-sub-wrap, .cat-sub, .nav-cat-sub {
+flex-basis: 100% !important;
+width: 100% !important;
+max-width: 100% !important;
+order: 3 !important;
+position: static !important;
+background: rgba(0,0,0,.15) !important;
+padding: .4rem 0 .8rem !important;
+}
+.cat-toggle, .cat-arrow {
+flex-shrink: 0 !important;
+order: 2 !important;
+}
+.cat-name {
+flex: 1 1 auto !important;
+min-width: 0 !important;
+word-break: normal !important;
+overflow-wrap: break-word !important;
+white-space: normal !important;
+order: 1 !important;
+}</style><style>/*afx*/.nav-item.has-dd:nth-last-child(-n+5) .dd{left:auto;right:-1rem}</style><style>/*afx*/aside .cat-name:hover,aside .sb-home:hover{background:rgba(127,127,127,.12) !important}
+/* Nav-arrow sin caja */
+.nav-arrow,.nav-arrow:hover,.nav-arrow:focus{background:transparent !important;border:none !important;outline:none !important;padding:0 .15rem !important;color:inherit !important;cursor:pointer !important;box-shadow:none !important}
+.cat-toggle:hover{background:rgba(127,127,127,.12) !important}
+p a[href^="/"]:not(.cta-btn):not(.hero-cta):not(.nav-contact-btn):hover{text-decoration-color:currentColor;opacity:.85}
+/* Cat-toggle sin caja */
+.cat-toggle{width:auto !important;min-width:32px;border:none !important;border-left:none !important;background:transparent !important;box-shadow:none !important;padding:.3rem .5rem !important}
+.navbar .nav{gap:.55rem !important}
+.logo-box,.brand-name,.brand{font-size:.82rem !important}
+.nav-item{font-size:.74rem !important;letter-spacing:.01em !important}
+/* Layout defensive */
+body{overflow-x:clip;max-width:100vw}
+body>*{max-width:100vw}
+/* Sidebar hover adaptive */
+aside .cat-name:hover,aside .sb-home:hover,aside .cat-sub-wrap a:hover,
+aside nav a:hover{color:inherit !important;text-decoration:underline !important;text-underline-offset:3px}
+/* Inline links visibles en prosa */
+p a[href^="/"]:not(.cta-btn):not(.hero-cta):not(.nav-contact-btn){color:var(--accent,#1d4ed8) !important;text-decoration:underline !important;text-decoration-color:rgba(29,78,216,.45);text-underline-offset:2px;font-weight:600}
+/* Navbar compacto */
+.navbar{padding:.65rem 1rem !important}
+aside .cat-name,aside .sb-home,aside nav a{color:inherit}</style><script>(function(){var L=0;function load(){if(L)return;L=1;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq("init","384176023222929");fbq("track","PageView");}["scroll","mousemove","touchstart","keydown","click"].forEach(function(e){window.addEventListener(e,load,{passive:!0,once:!0})});setTimeout(load,4000);})();</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=384176023222929&ev=PageView&noscript=1"/></noscript>  <link rel="preload" as="image" href="/img/sondaje-spt-4.webp" fetchpriority="high">
 
-<header>
-    <div class="container">
-        <div class="header-top">
-            <div>
-                <div style="display:inline-flex;align-items:center;gap:10px;"><svg viewBox="0 0 64 64" width="44" height="44" style="flex-shrink:0"><polygon points="32,4 58,18 58,46 32,60 6,46 6,18" fill="none" stroke="#E11D48" stroke-width="4"/><polygon points="32,14 49,23 49,41 32,50 15,41 15,23" fill="#F43F5E"/></svg><span style="font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;sans-serif;font-weight:800;color:#fafafa;letter-spacing:-0.02em;line-height:1;font-size:24px;">Bocholt De</span></div>
-                <div style="color:rgba(255,255,255,0.65);font-size:.8rem;margin-top:.4rem">Bocholt, Germany</div>
-            </div>
-            <div class="header-contact">
-                <a href="mailto:kontakt@geotechnik.sbs">kontakt@geotechnik.sbs</a>
-            </div>
-        </div>
-        <nav aria-label="breadcrumb" style="padding:.3rem 0;font-size:.78rem;color:rgba(255,255,255,0.75)"><ol style="list-style:none;display:flex;gap:.35rem;flex-wrap:wrap;padding:0;margin:0"><li><a href="/" style="color:inherit;text-decoration:none">Start</a></li><li>›</li><li>Erkundung</li><li>›</li><li aria-current="page" style="color:rgba(255,255,255,0.95)">SPT (Standard Penetration Test) in Bocholt – präzise Baugrun…</li></ol></nav>
-        <h1>SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung</h1>
-    </div>
-</header>
-
-<div class="container">
-    <div class="content-area">
-        <aside class="sidebar">
-            <nav><a href="index.html" class="home">Start</a><div class="cat-item" data-cat="erkundung"><div class="cat-row"><a href="../erkundung/" class="cat-name">Erkundung</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Erkundung"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../standard-penetration-test">SPT (Standard Penetration Test)</a></div></div><div class="cat-item" data-cat="in-situ-prufungen"><div class="cat-row"><a href="../in-situ-prufungen/" class="cat-name">In-Situ-Prüfungen</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir In-Situ-Prüfungen"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../felddichtebestimmung">Felddichtebestimmung (Sandkegelverfahren)</a><a data-interlink="1" href="../flachdilatometer-versuch">Flachdilatometer-Versuch (DMT)</a><a data-interlink="1" href="../ungestorte-probenahme">Ungestörte Probenahme (Shelby-Rohr)</a></div></div><div class="cat-item" data-cat="labor"><div class="cat-row"><a href="../labor/" class="cat-name">Labor</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Labor"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../bodenmechanische-untersuchung">Bodenmechanische Untersuchung</a><a data-interlink="1" href="../direkter-scherversuch">Direkter Scherversuch</a><a data-interlink="1" href="../einaxialer-druckversuch">Einaxialer Druckversuch (UCS)</a></div></div><div class="cat-item" data-cat="fundamente"><div class="cat-row"><a href="../fundamente/" class="cat-name">Fundamente</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Fundamente"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../bemessung-rammpfahlen">Bemessung von Rammpfählen</a><a data-interlink="1" href="../grundungen-schuttungen">Gründungen auf Schüttungen (Analyse)</a><a data-interlink="1" href="../pfahlanalyse-mantelreibung-vs-spitzendruck">Pfahlanalyse: Mantelreibung vs. Spitzendruck</a></div></div><div class="cat-item" data-cat="hange-wande"><div class="cat-row"><a href="../hange-wande/" class="cat-name">Hänge & Wände</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Hänge & Wände"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../boschungsstabilitatsanalyse">Böschungsstabilitätsanalyse</a><a data-interlink="1" href="../mechanisch-stabilisierter-erdkorper">MSE-Wandbemessung (mechanisch stabilisierter Erdkörper)</a><a data-interlink="1" href="../schuttstromanalyse">Schuttstromanalyse</a><a data-interlink="1" href="../spundwandbemessung">Spundwandbemessung</a><a data-interlink="1" href="../stutzwandbemessung">Stützwandbemessung</a></div></div><div class="cat-item" data-cat="bodenverbesserung"><div class="cat-row"><a href="../bodenverbesserung/" class="cat-name">Bodenverbesserung</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Bodenverbesserung"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../sanierung-kontaminierter-boden">Sanierung kontaminierter Böden</a><a data-interlink="1" href="../umgang-organischen-boden">Umgang mit organischen Böden</a></div></div><div class="cat-item" data-cat="seismik"><div class="cat-row"><a href="../seismik/" class="cat-name">Seismik</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Seismik"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../standortantwortanalyse">Standortantwortanalyse</a></div></div><div class="cat-item" data-cat="geophysik"><div class="cat-row"><a href="../geophysik/" class="cat-name">Geophysik</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Geophysik"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../ground-penetrating-radar">Georadar GPR (Ground Penetrating Radar)</a></div></div><div class="cat-item" data-cat="untertagebau"><div class="cat-row"><a href="../untertagebau/" class="cat-name">Untertagebau</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Untertagebau"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../geotechnische-baugrubenuberwachung">Geotechnische Baugrubenüberwachung</a></div></div></nav>
-        </aside>
-        <main>
-            <section><p>Auf einer Baustelle im Bocholter Norden, nahe der Aa, entsteht ein Mehrfamilienhaus mit sechs Vollgeschossen. Der Aushub zeigte eine Wechsellagerung aus feinsandigen Schluffen und Kiesen, die typisch für die Niederterrassen der Issel ist. Bevor der Rohbauer die Bewehrung legt, muss die Prognose zur Setzung und zur Tragfähigkeit des anstehenden Bodens verlässlich sein. Hier setzt der SPT (Standard Penetration Test) an: Mit einer standardisierten Ramme wird eine Spitze 30 cm in den Boden getrieben, und der Blowcount N liefert einen direkten Index für die Lagerungsdichte. In Bocholt, wo der Grundwasserspiegel oft hoch steht, ist dieser Versuch die erste Wahl, um schnell ein repräsentatives Bild des Untergrunds zu erhalten – ergänzt durch einen Georadar, wenn es um Hohlräume oder alte Kellerstrukturen geht.</p><figure style="margin:1.5rem auto;max-width:720px;text-align:center"><img src="../img/ensayo-spt-4.webp" loading="lazy" decoding="async" width="800" height="600" alt="Illustratives Bild von Ensayo spt in Bocholt" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid #E5E7EB"></figure></section>
-
-            <blockquote style="border-left:4px solid #E11D48;background:rgba(0,0,0,.03);padding:1rem 1.25rem;margin:1.5rem 0 1.5rem 1rem;font-style:italic;color:#333;font-size:1.05rem;line-height:1.55;border-radius:0 6px 6px 0">Der SPT-Blowcount N in den Kiesen der Issel-Niederterrasse liegt typisch zwischen 25 und 40 – ein Hinweis auf mitteldichte bis dichte Lagerung.</blockquote>
-
-            
-
-            <section>
-                <h2>Technische Details zur Leistung in Bocholt</h2>
-                <div>Die Stadt Bocholt hat sich seit dem 19. Jahrhundert von einer Textilhochburg zu einem modernen Logistik- und Gewerbestandort entwickelt. Der geologische Unterbau besteht aus quartären Kiesen und Sanden der Niederterrasse, die über tertiären Tonen liegen. Gerade in den älteren Stadtteilen, wo früher Ackerflächen oder Sieke (feuchte Senken) lagen, ist die Tragfähigkeit sehr heterogen. Der SPT-Ansatz liefert hier eine kontinuierliche Profilierung des Bohrguts. Die Norm DIN EN ISO 22476-3 schreibt vor, dass die Schlagzahl N bei jedem Schlag 75 cm dokumentiert wird. Wir führen den Versuch mit einem automatischen Hammer durch, der eine Fallhöhe von 76 cm garantiert – das eliminiert die manuelle Abweichung, die bei Seilwinden auftreten kann. Folgende Parameter werden aus dem N-Wert abgeleitet:<br><ul><li>Lagerungsdichte nach DIN 18126 (locker bis sehr dicht)</li><li>Scherfestigkeit über Korrelationen nach Terzaghi und Peck</li><li>Verformungsmodul Ev für Setzungsberechnungen</li><li>Bewertung der Verdichtbarkeit bei Hinterfüllungen</li></ul>Für die Beurteilung der Tragfähigkeit tieferer Schichten kombinieren wir den SPT mit dem Dilatometerversuch, der den Steifemodul in situ misst.</div>
-            </section>
-
-            <figure style="margin:2rem auto;text-align:center;max-width:60%"><figcaption style="font-size:.78rem;color:#64748b;margin-top:.4rem">SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung</figcaption></figure>
-
-            <div style="max-width:700px;margin:1.5rem auto;border-left:4px solid #E11D48;border-radius:6px;overflow:hidden;background:#FFF;box-shadow:0 1px 3px rgba(0,0,0,.05)"><table style="width:100%;border-collapse:collapse;font-size:.92rem"><thead><tr style="background:#E11D48;color:#FFF"><th style="padding:.75rem 1rem;text-align:left;font-weight:600">Parameter</th><th style="padding:.75rem 1rem;text-align:left;font-weight:600">Typischer Wert</th></tr></thead><tbody><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Gerätetyp</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">Automatischer Freifallhammer (Trip-Monkey)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Fallhöhe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">76 cm nach DIN EN ISO 22476-3</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Spitzenquerschnitt</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">20,3 cm² (Cone-Tip)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Eindringtiefe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">30 cm (Messintervall)</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Gemessene Größe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">Blowcount N (Schläge pro 30 cm)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Typische N-Werte in Bocholt</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">15–45 (je nach Tiefe und Kornfraktion)</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Maximale Bohrtiefe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">30 m (mit Spülhilfe)</td></tr></tbody></table></div>
-
-            <div style="margin:2rem 0"><h2>Demonstration video</h2><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px"><iframe src="https://www.youtube.com/embed/ck9BeqtudxM?rel=0" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none" loading="lazy" allowfullscreen></iframe></div></div>
-
-            <section>
-                <h2>Kritische Bodenfaktoren in Bocholt</h2>
-                <p>Ein häufiger Fehler, den Baufirmen in Bocholt begehen, ist der Verzicht auf den SPT bei flachen Gründungen. Sie stützen sich allein auf die Beschreibung des Bohrguts und überschätzen die Tragfähigkeit von schluffigen Sanden. Die Folge sind ungleichmäßige Setzungen, die zu Rissen in der Fassade oder zu Schäden an der Bodenplatte führen. In einem Fall am Bocholter Hafen führte dieser Irrtum zu einer Nachgründung mit Mikropfählen, die das Projekt um drei Monate verzögerte. Der SPT liefert den harten Zahlenwert, den die Statik braucht – ohne ihn bleibt die Prognose eine Schätzung. Besonders kritisch ist die Situation, wenn organische Schichten oder Torf eingestreut sind; der N-Wert sinkt dann auf unter 10, was sofort eine tiefere Gründung erzwingt.</p>
-            </section>
-
-            
-    <section class="block mid-cta" style="padding:2rem 0">
-      <div style="max-width:720px;margin:0 auto;background:linear-gradient(135deg,#16A34A15,#16A34A08);border-left:4px solid #16A34A;padding:1.5rem 1.8rem;border-radius:6px;text-align:center">
-        <h3 style="margin:0 0 .4rem;font-size:1.15rem;color:#1E293B;text-align:center">Benötigen Sie eine geotechnische Bewertung?</h3>
-        <p style="margin:0 0 1rem;color:#64748B;font-size:.92rem;text-align:center">Antwort innerhalb von 24h.</p>
-        <a href="mailto:kontakt@geotechnik.sbs" style="display:inline-block;background:#16A34A;color:#FFF !important;padding:1rem 2rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.05rem;box-shadow:0 4px 12px rgba(0,0,0,.15)">E-Mail: kontakt@geotechnik.sbs</a>
-      </div>
-    </section>
-
-            <div class="normas">
-                <strong>Anwendbare Normen:</strong> DIN EN ISO 22476-3: SPT-Versuch, DIN 18126: Lagerungsdichte nichtbindiger Böden, Eurocode 7 (EN 1997-1:2004): Geotechnische Bemessung, DIN 4020: Geotechnische Untersuchungen
-            </div>
-
-            <section>
-                <h2>Unsere Leistungen</h2>
-                <p>Unser Angebot umfasst den vollständigen SPT-Versuch in Bocholt – von der Planung der Bohransatzpunkte bis zur Auswertung der N-Werte. Wir stellen drei spezifische Dienstleistungen bereit:</p>
-                <style>.servicios-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:flex-start}.servicios-grid .servicio{flex:0 0 calc(50% - .5rem);min-width:260px;padding:1rem 1.2rem;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;position:relative;transition:border-color .18s,box-shadow .18s,transform .18s}.servicios-grid a.servicio-link{display:block;text-decoration:none;color:inherit;cursor:pointer}.servicios-grid a.servicio-link:hover{border-color:#E11D48;box-shadow:0 4px 14px rgba(0,0,0,.08);transform:translateY(-2px)}.servicios-grid a.servicio-link:hover h3{color:#E11D48}.servicio-arrow{position:absolute;right:1rem;bottom:.8rem;color:#E11D48;font-weight:700;opacity:.55;transition:transform .18s,opacity .18s}.servicios-grid a.servicio-link:hover .servicio-arrow{transform:translateX(4px);opacity:1}</style><div class="servicios-grid"><div class="servicio"><h3>SPT-Bohrung mit Probenahme</h3><p>Rammkernsondierungen mit durchgehender Gewinnung gestörter Bodenproben. Der SPT wird alle 1,0 m oder bei jedem Schichtwechsel ausgeführt. Das gewonnene Bohrgut wird nach DIN 4023 angesprochen und fotodokumentiert.</p></div><div class="servicio"><h3>N-Wert-Auswertung und Korrelation</h3><p>Umrechnung der gemessenen Schlagzahlen in Scherfestigkeit, Steifemodul und zulässige Bodenpressung. Wir nutzen die Korrelationen von Schmertmann, Kulhawy und Mayne für eine standsichere Bemessung.</p></div><div class="servicio"><h3>SPT-basierte Gründungsempfehlung</h3><p>Aus den N-Werten leiten wir die Gründungsart ab – Flachgründung, Tiefgründung oder Bodenverbesserung. In Bocholt empfehlen wir bei N-Werten unter 15 eine verbesserte Gründung mit Rüttelstopfverdichtung.</p></div></div>
-            </section>
-
-            <section>
-                <h2>Häufig gestellte Fragen</h2>
-                <details><summary>Was kostet ein SPT in Bocholt?</summary><p>Die Kosten für einen Standard-Penetration-Test liegen in Bocholt zwischen 480 und 610 Euro pro Bohrpunkt, inklusive Bohransatz, Hammerarbeit und Protokollierung. Der Preis variiert mit der Tiefe und der Anzahl der Messintervalle. Bei mehr als fünf Bohrpunkten gewähren wir einen Rabatt von 10 Prozent.</p></details><details><summary>Wie tief kann der SPT in Bocholt durchgeführt werden?</summary><p>Mit dem automatischen Hammer erreichen wir in den quartären Kiesen und Sanden typischerweise Tiefen von 15 bis 25 Metern. Unterhalb des Grundwasserspiegels setzen wir eine Spülhilfe ein, um den Bohrfortschritt zu gewährleisten. In tertiären Tonen stoppt der Versuch oft bei 10 Metern, da die Eindringwiderstände über 60 Schläge steigen.</p></details><details><summary>Unterscheidet sich der N-Wert in Bocholt von anderen Regionen?</summary><p>Ja, deutlich. In den Niederterrassen der Issel liegen die N-Werte zwischen 20 und 40, während sie in den Auenlehmen der Aa oft unter 15 fallen. Im Stadtteil Barlo, wo Kiese dominieren, sind Werte über 45 keine Seltenheit. Die regionale Geologie macht eine lokale Kalibrierung der Korrelationen erforderlich.</p></details><details><summary>Welche Norm gilt für den SPT in Deutschland?</summary><p>Der SPT wird in Deutschland nach DIN EN ISO 22476-3 durchgeführt. Die Norm schreibt den automatischen Hammer, eine Fallhöhe von 76 cm und die Aufzeichnung der Schlagzahlen für jede 15-cm-Stufe vor. Zusätzlich gilt DIN 4020 für die Planung der Untersuchungen und die Probengewinnung.</p></details><details><summary>Kann der SPT in Bocholt bei hohem Grundwasserstand durchgeführt werden?</summary><p>Ja, der SPT funktioniert direkt im Grundwasser. Der Bohrer wird verrohrt, und der Hammer schlägt unter Wasser. Der N-Wert wird dann als N_60 oder N_70 korrigiert, um den Einfluss des Auftriebs auf die Fallenergie zu kompensieren. In Bocholt mit seinem hohen Grundwasserspiegel ist das die Standardpraxis.</p></details>
-            </section>
-
-            <section>
-                <h2>Abdeckung in Bocholt</h2>
-                <link rel="stylesheet" href="/css/leaflet-c7f6.css"/>
-                <div id="mapa-ciudad"></div>
-                <script src="/js/leaflet-c7f6.js"></script>
-                <script>
-                    var map = L.map('mapa-ciudad').setView([51.8382715,6.6148669], 12);
-                    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png',{attribution:'&copy; OSM &copy; CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
-                    L.circle([0.0,0.0],{radius:3000,color:'#E11D48',fillColor:'#F43F5E',fillOpacity:0.18,weight:2}).addTo(map).bindPopup('Coverage area — Bocholt');
-                </script>
-            </section>
-        </main>
-    </div>
-</div>
-
-<link rel="stylesheet" href="/css/leaflet-c7f6.css"/>
-<script src="/js/leaflet-c7f6.js"></script>
-<script>
-(function(){function init(){if(typeof L==="undefined"){setTimeout(init,200);return;}var el=document.getElementById("map-leaflet");if(!el)return;var map=L.map(el).setView([51.8382715,6.6148669],12);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:18}).addTo(map);L.marker([51.8382715,6.6148669]).addTo(map).bindPopup("Bocholt").openPopup();}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init);}else{init();}})();
-</script><footer style="background:#18181B;color:rgba(255,255,255,.85);padding:2rem 1.5rem;text-align:center;font-size:.92rem">Bocholt, Germany · <a href="mailto:kontakt@geotechnik.sbs" style="color:#FFF;text-decoration:underline">kontakt@geotechnik.sbs</a><div data-updated="2026-04-10" style="font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.8rem">Zuletzt aktualisiert: 2026-04-26</div><div data-authority-refs class="authority-refs" style="text-align:center;font-size:.8rem;padding:.5rem 0;opacity:.6"><strong>Referenzen:</strong> <a href="https://www.din.de/" rel="nofollow noopener" target="_blank">DIN Normen</a> · <a href="https://eurocodes.jrc.ec.europa.eu/showpage.php?id=132" rel="nofollow noopener" target="_blank">Eurocode 7</a> · <a href="https://www.iso.org/committee/49802.html" rel="nofollow noopener" target="_blank">ISO Geotechnik</a></div></footer>
-
-<script>(function(){document.querySelectorAll(".cat-toggle").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();var s=b.parentElement.parentElement.querySelector(".cat-sub-wrap");var ex=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",!ex);if(s){s.hidden=ex;}});});})();</script></body>
-</html>
+<link rel="alternate" hreflang="de-DE" href="https://bocholt.geotechnik.sbs/standard-penetration-test/">
+</head><body><header><div class="container"><div class="header-top"><div><div style="display:inline-flex;align-items:center;gap:10px;"><svg viewBox="0 0 64 64" width="44" height="44" style="flex-shrink:0"><polygon points="32,4 58,18 58,46 32,60 6,46 6,18" fill="none" stroke="#E11D48" stroke-width="4"/><polygon points="32,14 49,23 49,41 32,50 15,41 15,23" fill="#F43F5E"/></svg><span style="font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;sans-serif;font-weight:800;color:#fafafa;letter-spacing:-0.02em;line-height:1;font-size:24px;">Bocholt De</span></div><div style="color:rgba(255,255,255,0.65);font-size:.8rem;margin-top:.4rem">Bocholt, Germany</div></div><div class="header-contact"><a href="mailto:kontakt@geotechnik.sbs">kontakt@geotechnik.sbs</a></div></div><nav aria-label="breadcrumb" style="padding:.3rem 0;font-size:.78rem;color:rgba(255,255,255,0.75)"><ol style="list-style:none;display:flex;gap:.35rem;flex-wrap:wrap;padding:0;margin:0"><li><a href="/" style="color:inherit;text-decoration:none">Start</a></li><li>›</li><li>Erkundung</li><li>›</li><li aria-current="page" style="color:rgba(255,255,255,0.95)">SPT (Standard Penetration Test) in Bocholt – präzise Baugrun…</li></ol></nav><h1>SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung</h1></div></header><div class="container"><div class="content-area"><aside class="sidebar"><nav><a href="index.html" class="home">Start</a><div class="cat-item" data-cat="erkundung"><div class="cat-row"><a href="../erkundung/" class="cat-name">Erkundung</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Erkundung"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../standard-penetration-test">SPT (Standard Penetration Test)</a></div></div><div class="cat-item" data-cat="in-situ-prufungen"><div class="cat-row"><a href="../in-situ-prufungen/" class="cat-name">In-Situ</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir In-Situ"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../felddichtebestimmung">Felddichtebestimmung (Sandkegelverfahren)</a><a data-interlink="1" href="../flachdilatometer-versuch">Flachdilatometer-Versuch (DMT)</a><a data-interlink="1" href="../ungestorte-probenahme">Ungestörte Probenahme (Shelby-Rohr)</a></div></div><div class="cat-item" data-cat="labor"><div class="cat-row"><a href="../labor/" class="cat-name">Labor</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Labor"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../bodenmechanische-untersuchung">Bodenmechanische Untersuchung</a><a data-interlink="1" href="../direkter-scherversuch">Direkter Scherversuch</a><a data-interlink="1" href="../einaxialer-druckversuch">Einaxialer Druckversuch (UCS)</a></div></div><div class="cat-item" data-cat="fundamente"><div class="cat-row"><a href="../fundamente/" class="cat-name">Fundamente</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Fundamente"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../bemessung-rammpfahlen">Bemessung von Rammpfählen</a><a data-interlink="1" href="../grundungen-schuttungen">Gründungen auf Schüttungen (Analyse)</a><a data-interlink="1" href="../pfahlanalyse-mantelreibung-vs-spitzendruck">Pfahlanalyse: Mantelreibung vs. Spitzendruck</a></div></div><div class="cat-item" data-cat="hange-wande"><div class="cat-row"><a href="../hange-wande/" class="cat-name">Hänge</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Hänge"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../boschungsstabilitatsanalyse">Böschungsstabilitätsanalyse</a><a data-interlink="1" href="../mechanisch-stabilisierter-erdkorper">MSE-Wandbemessung (mechanisch stabilisierter Erdkörper)</a><a data-interlink="1" href="../schuttstromanalyse">Schuttstromanalyse</a><a data-interlink="1" href="../spundwandbemessung">Spundwandbemessung</a><a data-interlink="1" href="../stutzwandbemessung">Stützwandbemessung</a></div></div><div class="cat-item" data-cat="Bodenverb."><div class="cat-row"><a href="../Bodenverb./" class="cat-name">Bodenverb.</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Bodenverb."><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../sanierung-kontaminierter-boden">Sanierung kontaminierter Böden</a><a data-interlink="1" href="../umgang-organischen-boden">Umgang mit organischen Böden</a></div></div><div class="cat-item" data-cat="seismik"><div class="cat-row"><a href="../seismik/" class="cat-name">Seismik</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Seismik"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../standortantwortanalyse">Standortantwortanalyse</a></div></div><div class="cat-item" data-cat="geophysik"><div class="cat-row"><a href="../geophysik/" class="cat-name">Geophysik</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Geophysik"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../ground-penetrating-radar">Georadar GPR (Ground Penetrating Radar)</a></div></div><div class="cat-item" data-cat="Tunnelbau"><div class="cat-row"><a href="../Tunnelbau/" class="cat-name">Tunnelbau</a><button class="cat-toggle" aria-expanded="false" aria-label="Expandir Tunnelbau"><span class="cat-arrow">▼</span></button></div><div class="cat-sub-wrap" hidden><a data-interlink="1" href="../geotechnische-baugrubenuberwachung">Geotechnische Baugrubenüberwachung</a></div></div></nav></aside><main><section><p>Auf einer Baustelle im Bocholter Norden, nahe der Aa, entsteht ein Mehrfamilienhaus mit sechs Vollgeschossen. Der Aushub zeigte eine Wechsellagerung aus feinsandigen Schluffen und Kiesen, die typisch für die Niederterrassen der Issel ist. Bevor der Rohbauer die Bewehrung legt, muss die Prognose zur Setzung und zur Tragfähigkeit des anstehenden Bodens verlässlich sein. Hier setzt der SPT (Standard Penetration Test) an: Mit einer standardisierten Ramme wird eine Spitze 30 cm in den Boden getrieben, und der Blowcount N liefert einen direkten Index für die Lagerungsdichte. In Bocholt, wo der Grundwasserspiegel oft hoch steht, ist dieser Versuch die erste Wahl, um schnell ein repräsentatives Bild des Untergrunds zu erhalten – ergänzt durch einen Georadar, wenn es um Hohlräume oder alte Kellerstrukturen geht.</p><figure style="margin:1.5rem auto;max-width:720px;text-align:center"><img src="/img/sondaje-spt-4.webp" loading="eager" decoding="async" width="800" height="600" alt="Illustratives Bild von SPT (Standard Penetration Test) in Bocholt" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid #E5E7EB" fetchpriority="high"></figure></section><blockquote style="border-left:4px solid #E11D48;background:rgba(0,0,0,.03);padding:1rem 1.25rem;margin:1.5rem 0 1.5rem 1rem;font-style:italic;color:#333;font-size:1.05rem;line-height:1.55;border-radius:0 6px 6px 0">Der SPT-Blowcount N in den Kiesen der Issel-Niederterrasse liegt typisch zwischen 25 und 40 – ein Hinweis auf mitteldichte bis dichte Lagerung.</blockquote><section><h2>Technische Details zur Leistung in Bocholt</h2><div>Die Stadt Bocholt hat sich seit dem 19. Jahrhundert von einer Textilhochburg zu einem modernen Logistik- und Gewerbestandort entwickelt. Der geologische Unterbau besteht aus quartären Kiesen und Sanden der Niederterrasse, die über tertiären Tonen liegen. Gerade in den älteren Stadtteilen, wo früher Ackerflächen oder Sieke (feuchte Senken) lagen, ist die Tragfähigkeit sehr heterogen. Der SPT-Ansatz liefert hier eine kontinuierliche Profilierung des Bohrguts. Die Norm DIN EN ISO 22476-3 schreibt vor, dass die Schlagzahl N bei jedem Schlag 75 cm dokumentiert wird. Wir führen den Versuch mit einem automatischen Hammer durch, der eine Fallhöhe von 76 cm garantiert – das eliminiert die manuelle Abweichung, die bei Seilwinden auftreten kann. Folgende Parameter werden aus dem N-Wert abgeleitet:<br><ul><li>Lagerungsdichte nach DIN 18126 (locker bis sehr dicht)</li><li>Scherfestigkeit über Korrelationen nach Terzaghi und Peck</li><li>Verformungsmodul Ev für Setzungsberechnungen</li><li>Bewertung der Verdichtbarkeit bei Hinterfüllungen</li></ul>Für die Beurteilung der Tragfähigkeit tieferer Schichten kombinieren wir den SPT mit dem Dilatometerversuch, der den Steifemodul in situ misst.</div></section><figure style="margin:2rem auto;text-align:center;max-width:60%"><figcaption style="font-size:.78rem;color:#64748b;margin-top:.4rem">SPT (Standard Penetration Test) in Bocholt – präzise Baugrunderkundung</figcaption></figure><div style="max-width:700px;margin:1.5rem auto;border-left:4px solid #E11D48;border-radius:6px;overflow:hidden;background:#FFF;box-shadow:0 1px 3px rgba(0,0,0,.05)"><table style="width:100%;border-collapse:collapse;font-size:.92rem"><thead><tr style="background:#E11D48;color:#FFF"><th style="padding:.75rem 1rem;text-align:left;font-weight:600">Parameter</th><th style="padding:.75rem 1rem;text-align:left;font-weight:600">Typischer Wert</th></tr></thead><tbody><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Gerätetyp</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">Automatischer Freifallhammer (Trip-Monkey)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Fallhöhe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">76 cm nach DIN EN ISO 22476-3</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Spitzenquerschnitt</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">20,3 cm² (Cone-Tip)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Eindringtiefe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">30 cm (Messintervall)</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Gemessene Größe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">Blowcount N (Schläge pro 30 cm)</td></tr><tr style="background:#FFFFFF"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Typische N-Werte in Bocholt</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">15–45 (je nach Tiefe und Kornfraktion)</td></tr><tr style="background:#FAFAF7"><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE">Maximale Bohrtiefe</td><td style="padding:.7rem 1rem;border-bottom:1px solid #EEE;color:#222;font-weight:500">30 m (mit Spülhilfe)</td></tr></tbody></table></div><div style="margin:2rem 0"><h2>Live process video</h2><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px"><iframe src="https://www.youtube-nocookie.com/embed/ck9BeqtudxM?rel=0" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none" loading="lazy" allowfullscreen></iframe></div></div><section><h2>Kritische Bodenfaktoren in Bocholt</h2><hr style="border:none;height:2px;background:linear-gradient(90deg,transparent,#A16207,transparent);margin:2rem 0;width:60%;margin-left:auto;margin-right:auto"><p>Ein häufiger Fehler, den Baufirmen in Bocholt begehen, ist der Verzicht auf den SPT bei flachen Gründungen. Sie stützen sich allein auf die Beschreibung des Bohrguts und überschätzen die Tragfähigkeit von schluffigen Sanden. Die Folge sind ungleichmäßige Setzungen, die zu Rissen in der Fassade oder zu Schäden an der Bodenplatte führen. In einem Fall am Bocholter Hafen führte dieser Irrtum zu einer Nachgründung mit Mikropfählen, die das Projekt um drei Monate verzögerte. Der SPT liefert den harten Zahlenwert, den die Statik braucht – ohne ihn bleibt die Prognose eine Schätzung. Besonders kritisch ist die Situation, wenn organische Schichten oder Torf eingestreut sind; der N-Wert sinkt dann auf unter 10, was sofort eine tiefere Gründung erzwingt.</p></section><section class="block" style="padding:1.5rem"><div style="max-width:1200px;margin:0 auto"><p style="margin-top:0">Diese Leistung ergänzt unsere <a href="/labor/">Laborversuche</a> für eine umfassende Projektanalyse.</p></div></section><section class="block mid-cta-c7f6-c7f6" style="padding:2rem 0"><div style="max-width:720px;margin:0 auto;background:linear-gradient(135deg,#16A34A15,#16A34A08);border-left:4px solid #16A34A;padding:1.5rem 1.8rem;border-radius:6px;text-align:center"><h3 style="margin:0 0 .4rem;font-size:1.15rem;color:#1E293B;text-align:center">Benötigen Sie eine geotechnische Bewertung?</h3><p style="margin:0 0 1rem;color:#64748B;font-size:.92rem;text-align:center">Antwort innerhalb von 24h.</p><a href="mailto:kontakt@geotechnik.sbs" style="display:inline-block;background:#16A34A;color:#FFF !important;padding:1rem 2rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.05rem;box-shadow:0 4px 12px rgba(0,0,0,.15)">E-Mail: kontakt@geotechnik.sbs</a></div></section><div class="normas"><strong>Anwendbare Normen:</strong> DIN EN ISO 22476-3: SPT-Versuch, DIN 18126: Lagerungsdichte nichtbindiger Böden, Eurocode 7 (EN 1997-1:2004): Geotechnische Bemessung, DIN 4020: Geotechnische Untersuchungen </div><section><h2>Unsere Leistungen</h2><p>Unser Angebot umfasst den vollständigen SPT-Versuch in Bocholt – von der Planung der Bohransatzpunkte bis zur Auswertung der N-Werte. Wir stellen drei spezifische Dienstleistungen bereit:</p><style>/*afx*/.servicios-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:flex-start}
+.servicios-grid a.servicio-link{display:block;text-decoration:none;color:inherit;cursor:pointer}
+.servicio-arrow{position:absolute;right:1rem;bottom:.8rem;color:#E11D48;font-weight:700;opacity:.55;transition:transform .18s,opacity .18s}
+.servicios-grid a.servicio-link:hover h3{color:#E11D48}
+.servicios-grid a.servicio-link:hover .servicio-arrow{transform:translateX(4px);opacity:1}
+.servicios-grid .servicio{flex:0 0 calc(50% - .5rem);min-width:260px;padding:1rem 1.2rem;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;position:relative;transition:border-color .18s,box-shadow .18s,transform .18s}
+.servicios-grid a.servicio-link:hover{border-color:#E11D48;box-shadow:0 4px 14px rgba(0,0,0,.08);transform:translateY(-2px)}/*sbhfix*/aside .sb-home{color:#FFF !important}</style><div class="servicios-grid"><div class="servicio"><h3>SPT-Bohrung mit Probenahme</h3><p>Rammkernsondierungen mit durchgehender Gewinnung gestörter Bodenproben. Der SPT wird alle 1,0 m oder bei jedem Schichtwechsel ausgeführt. Das gewonnene Bohrgut wird nach DIN 4023 angesprochen und fotodokumentiert.</p></div><div class="servicio"><h3>N-Wert-Auswertung und Korrelation</h3><p>Umrechnung der gemessenen Schlagzahlen in Scherfestigkeit, Steifemodul und zulässige Bodenpressung. Wir nutzen die Korrelationen von Schmertmann, Kulhawy und Mayne für eine standsichere Bemessung.</p></div><div class="servicio"><h3>SPT-basierte Gründungsempfehlung</h3><p>Aus den N-Werten leiten wir die Gründungsart ab – Flachgründung, Tiefgründung oder Bodenverb.. In Bocholt empfehlen wir bei N-Werten unter 15 eine verbesserte Gründung mit Rüttelstopfverdichtung.</p></div></div></section><section><h2>FAQ</h2><hr style="border:none;height:2px;background:linear-gradient(90deg,transparent,#A16207,transparent);margin:2rem 0;width:60%;margin-left:auto;margin-right:auto"><details><summary>Was kostet ein SPT in Bocholt?</summary><p>Die Kosten für einen Standard-Penetration-Test liegen in Bocholt zwischen 480 und 610 Euro pro Bohrpunkt, inklusive Bohransatz, Hammerarbeit und Protokollierung. Der Preis variiert mit der Tiefe und der Anzahl der Messintervalle. Bei mehr als fünf Bohrpunkten gewähren wir einen Rabatt von 10 Prozent.</p></details><details><summary>Wie tief kann der SPT in Bocholt durchgeführt werden?</summary><p>Mit dem automatischen Hammer erreichen wir in den quartären Kiesen und Sanden typischerweise Tiefen von 15 bis 25 Metern. Unterhalb des Grundwasserspiegels setzen wir eine Spülhilfe ein, um den Bohrfortschritt zu gewährleisten. In tertiären Tonen stoppt der Versuch oft bei 10 Metern, da die Eindringwiderstände über 60 Schläge steigen.</p></details><details><summary>Unterscheidet sich der N-Wert in Bocholt von anderen Regionen?</summary><p>Ja, deutlich. In den Niederterrassen der Issel liegen die N-Werte zwischen 20 und 40, während sie in den Auenlehmen der Aa oft unter 15 fallen. Im Stadtteil Barlo, wo Kiese dominieren, sind Werte über 45 keine Seltenheit. Die regionale Geologie macht eine lokale Kalibrierung der Korrelationen erforderlich.</p></details><details><summary>Welche Norm gilt für den SPT in Deutschland?</summary><p>Der SPT wird in Deutschland nach DIN EN ISO 22476-3 durchgeführt. Die Norm schreibt den automatischen Hammer, eine Fallhöhe von 76 cm und die Aufzeichnung der Schlagzahlen für jede 15-cm-Stufe vor. Zusätzlich gilt DIN 4020 für die Planung der Untersuchungen und die Probengewinnung.</p></details><details><summary>Kann der SPT in Bocholt bei hohem Grundwasserstand durchgeführt werden?</summary><p>Ja, der SPT funktioniert direkt im Grundwasser. Der Bohrer wird verrohrt, und der Hammer schlägt unter Wasser. Der N-Wert wird dann als N_60 oder N_70 korrigiert, um den Einfluss des Auftriebs auf die Fallenergie zu kompensieren. In Bocholt mit seinem hohen Grundwasserspiegel ist das die Standardpraxis.</p></details></section><section><h2>Abdeckung in Bocholt</h2><link rel="stylesheet" href="/css/leaflet-c7f6.css"/><div id="mapa-ciudad"></div><script src="/js/leaflet-c7f6.js"></script><script>
+var map = L.map('mapa-ciudad').setView([51.8382715,6.6148669], 12);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png',{attribution:'&copy; OSM &copy; CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);L.marker([51.8382715,6.6148669],{icon:L.divIcon({html:'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 36\" width=\"24\" height=\"36\"><path d=\"M12 0C5.4 0 0 5.4 0 12c0 9 12 24 12 24s12-15 12-24c0-6.6-5.4-12-12-12z\" fill=\"#E11D48\" stroke=\"#FFF\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"#FFF\"/></svg>',className:'',iconSize:[24,36],iconAnchor:[12,36]})}).addTo(map);
+L.circle([51.8382715,6.6148669],{radius:3000,color:'#E11D48',fillColor:'#F43F5E',fillOpacity:0.18,weight:2}).addTo(map).bindPopup('Coverage area — Bocholt');
+</script></section></main></div></div><link rel="stylesheet" href="/css/leaflet-c7f6.css"/><script src="/js/leaflet-c7f6.js"></script><script>
+(function(){function init(){if(typeof L==="undefined"){setTimeout(init,200);return;}var el=document.getElementById("map-leaflet");if(!el)return;var map=L.map(el).setView([51.8382715,6.6148669],12);L.tileLayer("https://{s}.tile-c7f6.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:18}).addTo(map);L.marker([51.8382715,6.6148669],{icon:L.divIcon({html:'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 36\" width=\"24\" height=\"36\"><path d=\"M12 0C5.4 0 0 5.4 0 12c0 9 12 24 12 24s12-15 12-24c0-6.6-5.4-12-12-12z\" fill=\"#E11D48\" stroke=\"#FFF\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"#FFF\"/></svg>',className:'',iconSize:[24,36],iconAnchor:[12,36],popupAnchor:[0,-32]})}).addTo(map).bindPopup("Bocholt").openPopup();}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init);}else{init();}})();
+</script><footer style="background:#18181B;color:rgba(255,255,255,.85);padding:2rem 1.5rem;text-align:center;font-size:.92rem">Bocholt, Germany · <a href="mailto:kontakt@geotechnik.sbs" style="color:#FFF;text-decoration:underline">kontakt@geotechnik.sbs</a><div data-updated="2026-04-28" style="font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.8rem">Zuletzt aktualisiert: 2026-04-28</div><div data-authority-refs class="authority-refs" style="text-align:center;font-size:.8rem;padding:.5rem 0;opacity:.6"><strong>Referenzen:</strong><a href="https://www.din.de/" rel="nofollow noopener" target="_blank">DIN Normen</a> · <a href="https://eurocodes.jrc.ec.europa.eu/showpage.php?id=132" rel="nofollow noopener" target="_blank">Eurocode 7</a> · <a href="https://www.iso.org/committee/49802.html" rel="nofollow noopener" target="_blank">ISO Geotechnik</a></div></footer><script>(function(){document.querySelectorAll(".cat-toggle").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();var s=b.parentElement.parentElement.querySelector(".cat-sub-wrap");var ex=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",!ex);if(s){s.hidden=ex;}});});})();</script></body></html>
